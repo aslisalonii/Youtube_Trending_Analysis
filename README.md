@@ -71,7 +71,7 @@ ________________________________________
 (https://drive.google.com/drive/folders/1OHQ6OSPPv39w8ImeFFAGaSJy2rO4ELWe?usp=drive_link)
 ________________________________________
 💻 GitHub Repository
-[Add Your GitHub Repository Link Here]
+(https://github.com/aslisalonii/Youtube_Trending_Analysis)
 ________________________________________
 📈 Business Insights
 •	Entertainment category receives the highest engagement
