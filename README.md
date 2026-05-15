@@ -65,10 +65,10 @@ The Power BI dashboard includes:
 ________________________________________
 🔗 Important Links
 📊 Power BI Dashboard
-[Add Your Power BI Dashboard Link Here]
+(https://1drv.ms/u/c/600c027341ff3b6a/IQBKfH664gSyQqrC0vzP_NATAeAg-aaa3Fjzu4DT9NYl9Y0?e=Ayhg9w)
 ________________________________________
 ☁️ Google Drive Project Files
-[Add Your Google Drive Link Here]
+(https://drive.google.com/drive/folders/1OHQ6OSPPv39w8ImeFFAGaSJy2rO4ELWe?usp=drive_link)
 ________________________________________
 💻 GitHub Repository
 [Add Your GitHub Repository Link Here]
